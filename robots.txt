@@ -1,2 +1,9 @@
 User-agent: *
+Allow: /phillic$
+Allow: /phillic/$
+Allow: /phillic/?
+Allow: /phillic/index.html$
+Allow: /sitemap.xml$
 Disallow: /
+
+Sitemap: https://tomorrownight.org/sitemap.xml
